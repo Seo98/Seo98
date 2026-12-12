@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="206" viewBox="0 0 540 206" role="img" aria-labelledby="title desc">
+  <title id="title">두 사람의 귀환석</title>
+  <desc id="desc">열린 상자에서 주황색과 청록색 귀환석이 하나씩 떠오릅니다.</desc>
+  <style>
+    @keyframes rise { from {transform:translateY(9px) scale(.91);opacity:.86} to {transform:translateY(0);opacity:1} }
+    @keyframes float { 0%,100% {transform:translateY(2px)} 50% {transform:translateY(-5px)} }
+    @keyframes sparkle { 0%,100% {opacity:.25} 48% {opacity:1} }
+    @media (prefers-reduced-motion:no-preference) {
+      .reveal {animation:rise .8s cubic-bezier(.15,.76,.19,1) both}
+      .gem {animation:float 4s ease-in-out infinite}
+      .light {animation:sparkle 2.8s ease-in-out infinite}
+    }
+  </style>
+  <defs>
+    <radialGradient id="aura">
+      <stop stop-color="#ffb970" stop-opacity=".62"/>
+      <stop offset=".56" stop-color="#ff8153" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fc806c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#70f8dc" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#3ad7f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x2=".15" y2="1">
+      <stop stop-color="#fff3ab"/><stop offset=".55" stop-color="#ffbf64"/><stop offset="1" stop-color="#ba652e"/>
+    </linearGradient>
+    <linearGradient id="plank" x2="0" y2="1">
+      <stop stop-color="#a1513b"/><stop offset="1" stop-color="#47263a"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#ffeab8" stop-opacity="0"/><stop offset="1" stop-color="#ffdf7a" stop-opacity=".6"/>
+    </linearGradient>
+    <path id="spark" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12Z"/>
+    <g id="strap">
+      <path fill="#301f34" d="M0 0h14v43H0Z"/>
+      <path fill="url(#brass)" d="M2 0h10v40H2Z"/>
+      <path fill="#814439" d="M5 9h4v4H5ZM5 30h4v4H5Z"/>
+    </g>
+  </defs>
+  <ellipse cx="270" cy="175" rx="103" ry="6" fill="#473f68" opacity=".2"/>
+  <ellipse cx="270" cy="170" rx="74" ry="7" fill="#483042" opacity=".28"/>
+  <ellipse cx="270" cy="110" rx="149" ry="96" fill="url(#aura)"/>
+  <path fill="#331e32" d="M216 135l-6-37 9-9h102l9 9-6 37z"/>
+  <path fill="url(#brass)" d="M220 126l-6-27 7-7h98l7 7-6 27z"/>
+  <path fill="#6f3534" d="M225 126l-5-26 4-3h92l4 3-5 26z"/>
+  <path fill="#3f2032" d="M224 100h92l-5 24h-82z"/>
+  <path fill="#e9a44d" d="M263 84h14v9h-14z"/>
+  <path fill="url(#beam)" d="M231 132l-38-69 49 44-7-81 36 73 24-83 2 85 43-45-32 76z"/>
+  <path fill="#302139" d="M211 126l8-14h102l8 14-4 41-6 6h-98l-6-6z"/>
+  <path fill="url(#brass)" d="M217 127l5-12h96l5 12Z"/>
+  <path fill="#fffad1" d="M222 126l4-8h88l4 8z"/>
+  <g fill="#ffd966">
+    <circle cx="239" cy="119" r="6"/><circle cx="248" cy="117" r="6"/><circle cx="280" cy="118" r="6"/><circle cx="301" cy="119" r="5"/>
+  </g>
+  <path fill="url(#plank)" d="M215 129h110l-4 36-4 4h-94l-4-4Z"/>
+  <path fill="#442139" d="M217 144h106v3H217ZM219 156h102v2H219Z"/>
+  <use xlink:href="#strap" x="227" y="127"/><use xlink:href="#strap" x="299" y="127"/>
+  <path fill="#ffc863" d="M215 126h110v5H215Z"/>
+  <path fill="#f9af52" d="M220 164h100v4H220Z"/>
+  <path fill="#492637" d="M255 130h30v20l-15 8-15-8Z"/>
+  <path fill="url(#brass)" d="M258 128h24v19l-12 7-12-7Z"/>
+  <path fill="#5b3331" d="M268 141a4 4 0 1 1 4 0l2 5h-8Z"/>
+  <g transform="translate(241 54)">
+    <g class="reveal">
+      <g class="gem">
+        <circle r="57" fill="url(#aura)"/>
+        <g transform="rotate(-12)">
+          <path fill="#ac453b" d="M0-29l18 14v22L0 30-18 7v-22Z"/>
+          <path fill="#ff9951" d="M0-27l16 13V6L0 26-16 6v-20Z"/>
+          <path fill="#fff6a3" d="M0-27l16 13-9 4-14 1-9-5Z"/>
+          <path fill="#ffe893" d="M-16-14l9 4v17l-9-1Z"/>
+          <path fill="#f56148" d="M7-10l9-4V6L0 26l7-19Z"/>
+          <path fill="#ffc852" d="M-7-10H7V7L0 18-7 7Z"/>
+          <path fill="#fffdec" d="M0-9L4 0 0 8-4 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(299 46)">
+    <g class="reveal" style="animation-delay:.12s">
+      <g class="gem" style="animation-delay:-1.65s">
+        <circle r="54" fill="url(#mist)"/>
+        <g transform="rotate(14)">
+          <path fill="#23568e" d="M0-29l18 14v22L0 30-18 7v-22Z"/>
+          <path fill="#23c8ca" d="M0-27l16 13V6L0 26-16 6v-20Z"/>
+          <path fill="#dbfff1" d="M0-27l16 13-9 4-14 1-9-5Z"/>
+          <path fill="#aafff7" d="M-16-14l9 4v17l-9-1Z"/>
+          <path fill="#3798d6" d="M7-10l9-4V6L0 26l7-19Z"/>
+          <path fill="#54ecd6" d="M-7-10H7V7L0 18-7 7Z"/>
+          <path fill="#f3ffff" d="M0-9L4 0 0 8-4 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#ffb153" class="light">
+    <use xlink:href="#spark" x="193" y="86"/>
+    <use xlink:href="#spark" transform="translate(270 26) scale(.54)"/>
+    <use xlink:href="#spark" transform="translate(368 118) scale(.42)"/>
+    <path stroke="#f7ae54" stroke-width="3" stroke-linecap="round" d="M162 108h.1M212 47h.1M204 141h.1M332 82h.1M345 47h.1M394 94h.1M181 125h.1"/>
+  </g>
+  <g fill="#57c6bd" class="light" style="animation-delay:-1.4s">
+    <use xlink:href="#spark" x="351" y="73"/>
+    <use xlink:href="#spark" transform="translate(173 67) scale(.4)"/>
+    <use xlink:href="#spark" transform="translate(333 134) scale(.55)"/>
+  </g>
+</svg>

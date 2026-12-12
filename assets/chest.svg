@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="52" viewBox="0 0 540 52">
+  <defs>
+    <linearGradient id="falloff"><stop stop-color="#ba7a50" stop-opacity="0"/><stop offset="1" stop-color="#d69955" stop-opacity=".85"/></linearGradient>
+    <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#ffea97"/><stop offset="1" stop-color="#c77b41"/></linearGradient>
+    <g id="filigree">
+      <path fill="url(#falloff)" d="M0 26 201 25l6 1-6 1Z"/>
+      <path fill="#e6a358" d="M218 19l2 5 6 2-6 2-2 5-2-5-6-2 6-2Z"/>
+      <path fill="#b38359" d="M232 23l3 3-3 3-3-3Z"/>
+    </g>
+  </defs>
+  <use href="#filigree"/>
+  <use href="#filigree" transform="translate(540 0) scale(-1 1)"/>
+  <path fill="#472636" d="M248 14l6-6h32l6 6v26l-4 4h-36l-4-4Z"/>
+  <path fill="#9a4c36" d="M251 16l5-5h28l5 5v23h-38Z"/>
+  <path fill="#682e31" d="M251 26h38v13h-38Z"/>
+  <path fill="url(#brass)" d="M254 11h5v28h-5ZM281 11h5v28h-5ZM252 38h36v3h-36Z"/>
+  <path fill="#ffce68" d="M250 21h40v4h-40Z"/>
+  <path fill="#492537" d="M263 20h14v10l-7 4-7-4Z"/>
+  <path fill="#ffd371" d="M265 21h10v8l-5 3-5-3Z"/>
+  <path fill="#542538" d="M269 26a2 2 0 1 1 2 0l1 3h-4Z"/>
+  <path fill="#ffd884" d="M256 10h28v3h-28Z"/>
+</svg>
