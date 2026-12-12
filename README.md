@@ -1,48 +1,22 @@
-![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=250&section=header&text=SEO's%20GitHub!&fontSize=75&animation=fadeIn&fontAlignY=38)
+<img src="./assets/astra.svg" width="100%" alt="Seo98 · Unity Game Developer">
 
-<div align="center">
+Unity와 C#으로 전투와 인벤토리를 만듭니다.  
+히트박스를 편집하고 오브젝트 간 참조를 추적하는 에디터 도구도 개발합니다.
 
-### 👋 자기소개
-츠무기는 너무좋아 해병
+[개발 블로그](https://velog.io/@dnfl111/posts) &nbsp;·&nbsp; [dnfl112p@gmail.com](mailto:dnfl112p@gmail.com)
 
----
+## Gameplay
 
-### 💻 GitHub Stats
-![Seo98's GitHub stats](https://github-readme-stats-ashen-six-uuiob0xlcw.vercel.app/api?username=Seo98&count_private=true&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Seo98&layout=compact&theme=tokyonight)
+**Project G** &nbsp;&nbsp; [저장소](https://github.com/Seo98/Unity-Modular-Inventory-Stats-Framework) · [판정 코드](https://github.com/Seo98/Unity-Modular-Inventory-Stats-Framework/blob/8fab93372e2206989a8a2e047313d2ce584ea9c8/Assets/@Scripts/Character/Combat/ServerHitboxQuery.cs#L131-L141) · [팀 데모](https://youtu.be/lBFEAHTD9JI)  
+한 번의 공격에 여러 히트박스가 겹쳐도 서버는 같은 대상에게 피해를 한 번만 적용합니다.
 
+**Lucky Defense** &nbsp;&nbsp; [저장소](https://github.com/Seo98/LuckyDefenseGame_Base) · [영웅 합성](https://github.com/Seo98/LuckyDefenseGame_Base/blob/6714963dd8db2ba5c85a54caa56d1d4062c97a63/Assets/@Scripts/Battle/HeroSynthesisService.cs#L110-L166)  
+합성 재료를 먼저 예약하고, 새 영웅의 배치와 인구수 등록이 끝난 뒤에만 소모합니다.
 
----
+## Developer Tools
 
-<div align="center">
+**한씨 (HanCSharp)** &nbsp;&nbsp; [저장소](https://github.com/Seo98/HanCSharp) · [문장 변환](https://github.com/Seo98/HanCSharp/blob/b3f79f6eebdfd0ef301c6ef7ffbbccc3eec6d6ca/src/HanCSharp.Core/NaturalSentenceSyntax.cs#L72-L83)  
+`이 물체는 오른쪽으로 초당 3만큼 움직인다.` 같은 한국어 문장을 Unity C# 코드로 변환합니다.
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual%20Studio](https://img.shields.io/badge/VS-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-</div>
-
-
----
-
-### 🌱 About Me
-- ~Ing
-- llm AI based Fantasy RPG Simulation
-- Luck Defense
-- G_ 
----
-
-### 🗨️ Contact & Hits
-[![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=blue&label=hits&size=large&base_count=99999)](https://myhits.vercel.app)  
-📫 **Email:** dnfl112p@gmail.com
-
-📫 **blog** : https://velog.io/@dnfl111/posts
-
-</div>
-
----
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer)
+**Unity Dependency Graph** &nbsp;&nbsp; [저장소](https://github.com/Seo98/Unity_Dependency-Graph) · [참조 분석](https://github.com/Seo98/Unity_Dependency-Graph/blob/7df1316d9d1565696df4a20e14b06b9f35d22dc2/DependencyGraph/Editor/DependencyGraphAnalyzer.cs#L49-L87)  
+씬의 오브젝트 참조와 C# 타입 간 의존성을 구분해 그래프로 보여 줍니다.
